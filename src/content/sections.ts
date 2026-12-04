@@ -122,6 +122,7 @@ export const checklistSection = {
 export const finalCtaSection = {
   title: "Seu extrato pode mostrar mais do que parece.",
   text: "Mande uma mensagem agora e receba a análise gratuita do seu caso, sem sair de casa.",
+  note: "Atendimento exclusivo para empregados de empresas privadas (CLT). Não atendemos servidores públicos.",
 };
 
 export const legalNotice =

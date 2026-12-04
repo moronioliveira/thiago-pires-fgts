@@ -38,6 +38,11 @@ export const faq: FaqItem[] = [
       "Depois que o contrato termina, o prazo para entrar com a ação trabalhista é de 2 anos. Quanto antes o extrato for analisado, melhor.",
   },
   {
+    question: "Sou servidor público. Vocês atendem o meu caso?",
+    answer:
+      "Não. O atendimento é exclusivo para quem trabalha em empresa privada, com carteira assinada (CLT). O escritório não atende servidores públicos.",
+  },
+  {
     question: "A análise é gratuita mesmo?",
     answer:
       "Sim. A análise inicial do seu caso pelo WhatsApp não tem custo. Se houver base para a ação, as condições de contratação são explicadas com transparência antes de qualquer decisão.",

@@ -4,7 +4,8 @@ export const hero = {
   eyebrow: "Atendimento online para todo o Brasil",
   /** Cada item é uma linha do título no desktop */
   titleLines: ["FGTS sem depósito?", "Você pode ter direito à rescisão indireta."],
-  lead: "Envie seu extrato pelo WhatsApp e receba uma análise gratuita. Atendimento online para trabalhadores CLT de todo o Brasil.",
+  lead: "Envie seu extrato pelo WhatsApp e receba uma análise gratuita. Atendimento online para trabalhadores de empresas privadas (CLT) de todo o Brasil.",
+  scopeNote: "Atendimento exclusivo para empregados de empresas privadas. Não atendemos servidores públicos.",
   statementCaption: "Exemplo ilustrativo de extrato do FGTS",
   secondaryLink: { label: "Como funciona", href: "#como-funciona" },
 };

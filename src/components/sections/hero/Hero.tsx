@@ -45,6 +45,10 @@ export function Hero() {
               {hero.secondaryLink.label}
             </a>
           </div>
+
+          <p className="mt-5 max-w-[52ch] animate-fade-up text-sm leading-normal text-muted [animation-delay:950ms]">
+            {hero.scopeNote}
+          </p>
         </div>
 
         <figure className="mr-4.5 lg:mr-0">

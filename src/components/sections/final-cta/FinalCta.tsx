@@ -27,6 +27,7 @@ export function FinalCta() {
             <p className="mt-4.5 max-w-[46ch] text-lg leading-relaxed text-ink/80 md:text-[19px]">
               {finalCtaSection.text}
             </p>
+            <p className="mt-3 max-w-[46ch] text-sm leading-normal text-ink/70">{finalCtaSection.note}</p>
           </div>
           <WhatsAppButton location="final" variant="dark" className="relative w-full md:w-auto" />
         </div>
