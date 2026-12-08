@@ -5,6 +5,17 @@ const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
   },
+  // O endereço automático da Vercel manda para o domínio oficial (evita conteúdo duplicado no Google).
+  async redirects() {
+    return [
+      {
+        source: "/:path*",
+        has: [{ type: "host", value: "thiago-pires-fgts.vercel.app" }],
+        destination: "https://fgts.thiagopiresadvocacia.com.br/:path*",
+        permanent: true,
+      },
+    ];
+  },
   async headers() {
     return [
       {
