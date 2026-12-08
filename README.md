@@ -1,5 +1,7 @@
 # Landing page: Rescisão indireta por FGTS
 
+> 🔗 **Sistema no ar:** https://thiago-pires-fgts.vercel.app
+
 Landing page de captação de leads para o escritório **Thiago Pires Advocacia e Consultoria**, focada em trabalhadores CLT cuja empresa não deposita (ou deposita errado) o FGTS. Atendimento online para todo o Brasil, com conversão direta pelo WhatsApp.
 
 **Stack:** Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS v4. Sem banco de dados e sem formulário.
